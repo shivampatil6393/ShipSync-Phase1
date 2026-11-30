@@ -4,3 +4,9 @@ __pycache__/
 *.sqlite3
 .env
 uploads/
+*.db
+*.sqlite3
+.env
+uploads/
+.venv/
+__pycache__/
